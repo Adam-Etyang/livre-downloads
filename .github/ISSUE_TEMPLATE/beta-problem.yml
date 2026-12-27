@@ -1,0 +1,34 @@
+name: Report a problem
+description: Report a problem with the livre desktop beta.
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Please keep private books, backups, and personal information out of your report.
+  - type: input
+    id: version
+    attributes:
+      label: livre version
+      placeholder: v0.1.1
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Operating system and processor
+      placeholder: Windows 11 x64, macOS 15 Apple Silicon, or Ubuntu 24.04 ARM64
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Tell us what you did before the problem occurred.
+    validations:
+      required: true
