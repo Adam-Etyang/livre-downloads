@@ -279,6 +279,18 @@ mark { background: #e8f8ad; color: inherit; }
 .download-group + .download-group { margin-top: .55rem; }
 .download-group > span { min-width: 3.5rem; color: #e0d8f4; font: .78rem var(--mono); }
 .install :focus-visible { outline-color: var(--lime); }
+.feedback { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.feedback h2 { margin: 0 0 1.25rem; }
+.feedback form { max-width: 38rem; }
+.feedback-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.feedback label { display: grid; gap: .4rem; margin-bottom: 1rem; font-size: .9rem; }
+.feedback label small, .feedback form > p { color: var(--muted); }
+.feedback input, .feedback textarea { padding: .65rem .75rem; border: 1px solid #a99acb; border-radius: .32rem; background: #fff; color: var(--deep); font: inherit; width: 100%; }
+.feedback textarea { resize: vertical; }
+.feedback form > p { margin: 0 0 1rem; font-size: .85rem; }
+.feedback-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+.feedback-actions p { margin: 0; }
+.feedback button:disabled { opacity: .65; }
 .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.7rem; }
 .site-footer p { color: var(--muted); }
 

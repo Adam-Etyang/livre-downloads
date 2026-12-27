@@ -9,6 +9,7 @@
   <link rel="icon" href="livre.svg" type="image/svg+xml">
   <link rel="stylesheet" href="margin.css">
   <script src="preview.js" defer></script>
+  <script src="feedback.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -212,7 +213,7 @@
           <p class="label">VERSION 0.1.1 BETA</p>
           <h2 id="install-title">Your books.<br>Your machine.</h2>
           <p>Your library and reading data stay on your device. Download livre for your operating system.</p>
-          <a class="text-link feedback-link" href="https://github.com/Adam-Etyang/livre-downloads/issues/new?template=beta-problem.yml">Report a problem</a>
+          <a class="text-link feedback-link" href="#feedback">Report a problem</a>
         </div>
         <div class="install-package">
           <div class="download-platform">
@@ -253,6 +254,29 @@
           </div>
         </div>
       </div>
+    </section>
+    <section class="feedback wrap" id="feedback" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Beta feedback</h2>
+      <form id="feedback-form" action="https://livre-feedback.vercel.app/api/feedback" method="post">
+        <div class="feedback-fields">
+          <label><span>livre version <small>(optional)</small></span>
+            <input name="version" maxlength="40" placeholder="0.1.1">
+          </label>
+          <label><span>Operating system and processor <small>(optional)</small></span>
+            <input name="platform" maxlength="120" placeholder="Windows 11 x64">
+          </label>
+        </div>
+        <label>What happened?
+          <textarea name="message" rows="5" maxlength="3000" required aria-describedby="feedback-help" placeholder="Tell us what you tried and what you expected to happen."></textarea>
+        </label>
+        <p id="feedback-help">Please leave out personal information and private book contents.</p>
+        <div hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="feedback-actions">
+          <button class="button button-primary" type="submit" disabled>Send feedback</button>
+          <p id="feedback-status" role="status" aria-live="polite"></p>
+        </div>
+        <noscript><p>Enable JavaScript to send feedback from this page.</p></noscript>
+      </form>
     </section>
   </main>
 
