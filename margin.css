@@ -266,6 +266,7 @@ mark { background: #e8f8ad; color: inherit; }
 .install .label { color: var(--lime); }
 .install h2 { margin-block: .75rem 1rem; }
 .install p:not(.label) { max-width: 50ch; color: #e0d8f4; }
+.install .feedback-link { display: inline-block; color: var(--lime); text-decoration: underline; text-underline-offset: .25em; }
 .install-package { width: min(100%, 30rem); border: 1px solid #7665a2; padding: clamp(1.1rem, 3vw, 2rem); background: #32255e; }
 .download-platform + .download-platform { border-top: 1px solid #7665a2; margin-top: 1rem; padding-top: 1rem; }
 .download-platform h3 { margin: 0 0 .65rem; font-size: 1.1rem; }
