@@ -191,9 +191,6 @@ mark { background: #e8f8ad; color: inherit; }
 .margin-note p:not(.sample-label) { margin-block: .4rem; font: italic .91rem/1.33 var(--serif); }
 .source-tag { color: var(--muted); font: .58rem/1.4 var(--mono); }
 .example-quote { border-left: 2px solid #a389d4; padding-left: .7rem; }
-.recall-view { grid-template-columns: 1fr; }
-.reveal { color: var(--purple); }
-.reveal summary { cursor: pointer; width: fit-content; padding: .3rem 0; font: 600 .76rem/1.5 var(--mono); }
 .reader-footer { border-top: 1px solid var(--line); }
 .progress-line { width: 42%; height: 3px; background: linear-gradient(90deg, #8765c0 33%, #ded4ed 33%); }
 .stages { display: flex; flex-wrap: wrap; gap: .22rem; }
@@ -308,7 +305,6 @@ mark { background: #e8f8ad; color: inherit; }
   .hero h1 { font-size: clamp(3.45rem, 8vw, 5.45rem); }
   .hero-description { max-width: 43ch; }
   .reader-view { grid-template-columns: minmax(0, 1fr) minmax(7rem, .42fr); }
-  .recall-view { grid-template-columns: 1fr; }
   .feature-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 43rem) {

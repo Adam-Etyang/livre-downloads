@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6fc">
-  <meta name="description" content="livre is a local-first desktop reader for PDFs and EPUBs. Read, annotate, and remember more of what you read.">
+  <meta name="description" content="livre is a local-first desktop reader for PDFs and EPUBs. Highlight passages, add notes, and pick up where you left off.">
   <title>livre — A reader for curious minds</title>
   <link rel="icon" href="livre.svg" type="image/svg+xml">
   <link rel="stylesheet" href="margin.css">
@@ -29,7 +29,7 @@
       <div class="hero-copy">
         <p class="label hero-label"><span class="status-dot"></span> LOCAL-FIRST DESKTOP READER</p>
         <h1 id="headline">Read deeply.<br><em>Keep the thread.</em></h1>
-        <p class="hero-description">A reading desk for PDFs and EPUBs. Highlight what matters, write beside the page, and come back to the ideas you want to keep.</p>
+        <p class="hero-description">A reading desk for PDFs and EPUBs. Highlight a passage, add a note, and return to the exact words that caught your attention.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#install">Get livre <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#workflow">See how it works <span aria-hidden="true">↓</span></a>
@@ -43,7 +43,7 @@
           <div class="stages" role="group" aria-label="Preview stage" hidden>
             <button type="button" data-stage="read" aria-controls="demo-read" aria-pressed="true"><span>01</span> Read</button>
             <button type="button" data-stage="annotate" aria-controls="demo-annotate" aria-pressed="false"><span>02</span> Annotate</button>
-            <button type="button" data-stage="recall" aria-controls="demo-recall" aria-pressed="false"><span>03</span> Recall</button>
+            <button type="button" data-stage="return" aria-controls="demo-return" aria-pressed="false"><span>03</span> Return</button>
           </div>
         </figcaption>
         <div class="drawing">
@@ -68,27 +68,28 @@
             </section>
             <section class="reader-view" id="demo-annotate" aria-labelledby="annotate-title" hidden>
               <div class="sample">
-                <p class="sample-label">WORKSPACE <span> / </span> LINKED NOTE</p>
+                <p class="sample-label">NOTES <span> / </span> KEY IDEA</p>
                 <h2 id="annotate-title">Pick up the thread</h2>
                 <p class="example-quote">“A good note gives you somewhere to begin again.”</p>
                 <p>Leave enough context that I can pick up the question without rereading the whole chapter.</p>
               </div>
               <aside class="margin-note">
-                <p class="sample-label"><span aria-hidden="true">↳</span> RELATED NOTE</p>
+                <p class="sample-label"><span aria-hidden="true">↳</span> MY NOTE</p>
                 <p>Compare this with the first chapter’s idea of a second walk.</p>
-                <span class="source-tag">§ 01 · ¶ 03</span>
+                <span class="source-tag">§ 02 · ¶ 02</span>
               </aside>
             </section>
-            <section class="reader-view recall-view" id="demo-recall" aria-labelledby="recall-title" hidden>
+            <section class="reader-view" id="demo-return" aria-labelledby="return-title" hidden>
               <div class="sample">
-                <p class="sample-label">REVIEW <span> / </span> SECTION RECALL</p>
-                <h2 id="recall-title">What do you remember?</h2>
-                <p>What does a good note preserve besides the idea itself?</p>
-                <details class="reveal">
-                  <summary>Reveal source</summary>
-                  <p>It preserves the question that made the idea matter.</p>
-                </details>
+                <p class="sample-label">CONTINUE READING</p>
+                <h2 id="return-title">Field Notes</h2>
+                <p>How ideas stick · 33% through</p>
+                <p class="example-quote">“On a second walk through a city, you notice the alley you missed the first time.”</p>
               </div>
+              <aside class="margin-note">
+                <p class="sample-label">RECENT KEY IDEA</p>
+                <p>Compare this with the first chapter’s idea of a second walk.</p>
+              </aside>
             </section>
             <div class="reader-footer"><span>02 / 06</span><span class="progress-line" aria-hidden="true"></span><span>FIELD NOTES</span></div>
           </div>
@@ -100,7 +101,7 @@
       <div class="wrap spec-inner">
         <p><span>01 / FORMAT</span> PDF &amp; EPUB</p>
         <p><span>02 / STORAGE</span> On your device</p>
-        <p><span>03 / WORKFLOW</span> Read → Write → Recall</p>
+        <p><span>03 / WORKFLOW</span> Read → Annotate → Return</p>
       </div>
     </div>
 
@@ -122,35 +123,33 @@
           <p>Bookmark a spot, highlight a key idea, or leave a passage-linked note. Collect open questions and passages to revisit, then return to the source when you’re ready.</p>
         </article>
         <article>
-          <p class="index">[03] / WRITE</p>
-          <h3>Think beside the text.</h3>
-          <p>Open a resizable Workspace to write next to the page. Link a note to a selection or reading position, and connect related notes from the same book.</p>
+          <p class="index">[03] / LIBRARY</p>
+          <h3>Pick up where you left off.</h3>
+          <p>Browse by cover, search by title, or jump straight back in from Continue Reading. Your place and recent key idea are waiting there.</p>
         </article>
         <article>
-          <p class="index">[04] / RECALL</p>
-          <h3>See what stayed.</h3>
-          <p>Recall a section with the text hidden. Add a prompt or open question to spaced review, reveal the source, and rate your recall to schedule the next attempt.</p>
+          <p class="index">[04] / FLOW</p>
+          <h3>Follow the math.</h3>
+          <p>PDF Flow rebuilds supported equations with MathML, including fractions and multi-line integrals. When the layout is ambiguous, it shows a crop of the original equation.</p>
         </article>
         <article>
           <p class="index">[05] / FOCUS</p>
           <h3>Make room to read.</h3>
-          <p>Use quiet mode, adjustable typography, light or dark appearance, and keyboard shortcuts. Set a focus timer and leave a short recap for your next session.</p>
+          <p>Switch between light and dark, adjust the type, or press F for quiet mode. Use the keyboard to bookmark a page without breaking your stride.</p>
         </article>
         <article>
-          <p class="index">[06] / MEASURE</p>
-          <h3>See your reading activity.</h3>
-          <p>Look back at sessions, sections visited, annotations, and recall attempts, including optional confidence ratings. Export reading activity as CSV.</p>
+          <p class="index">[06] / BACKUP</p>
+          <h3>Take your library with you.</h3>
+          <p>Download a single ZIP with your books, reading positions, highlights, notes, and bookmarks. Restore it into an empty library on another computer.</p>
         </article>
       </div>
       <details class="implementation-notes">
-        <summary>Format, library, and passage help details</summary>
+        <summary>PDF Flow and library details</summary>
         <dl>
           <dt>PDF Flow</dt>
           <dd>Flow can preserve image regions, reconstruct navigable contents pages and simple ruled tables, and show detected captioned vector figures. Use Page mode for complex layouts or scans; searching and highlighting scans require an OCR text layer.</dd>
           <dt>Library and backups</dt>
-          <dd>Reimporting the same document opens its existing entry, even after a rename. Export originals and reading data as a ZIP, including positions, annotations, Workspace notes and links, and the review schedule. Restore into an empty library.</dd>
-          <dt>Optional passage help</dt>
-          <dd>With a provider configured, you can ask it to explain a selection, guide you through it, or test your understanding. livre passes your question and selected context to that provider, and you can save the answer as a linked note. The codebase ships with no provider configured.</dd>
+          <dd>Reimporting the same document opens its existing entry, even after a rename. Before upgrading from an earlier beta, download a backup. Saved study data stays in your library and backups, even for tools that are unavailable in this beta.</dd>
         </dl>
       </details>
     </section>
@@ -159,20 +158,20 @@
       <div class="section-intro">
         <p class="label"><span>//</span> IN THE APP</p>
         <h2 id="screens-title">Real pages,<br>real notes.</h2>
-        <p>Screens from livre, using a sample book.</p>
+        <p>The reader, notes panel, and library in the 0.1.2 beta.</p>
       </div>
       <figure class="shot">
         <div class="shot-frame">
           <div class="reader-bar">
             <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>field-notes.epub</span>
-            <span class="reader-mode">WORKSPACE</span>
+            <span class="reader-mode">READ</span>
           </div>
-          <img src="screenshots/reader-workspace.webp" alt="The reader open beside a Workspace note, with a highlighted passage and the note linked to its source." width="2560" height="1640" loading="lazy">
+          <img src="screenshots/reader.webp" alt="Field Notes open in the EPUB reader with a highlighted sentence." width="2560" height="1640" loading="lazy">
         </div>
         <figcaption>
           <span class="index">FIG. 02</span>
-          <span>Write beside the page. Each note links back to the passage it came from.</span>
+          <span>Select a passage to highlight it and attach a note.</span>
         </figcaption>
       </figure>
       <div class="shots-grid">
@@ -183,11 +182,11 @@
               <span>Notes &amp; highlights</span>
               <span class="reader-mode">NOTES</span>
             </div>
-            <img src="screenshots/reader-notes.webp" alt="The Notes panel over the reader, showing a saved question tied to a highlighted passage." width="2560" height="1640" loading="lazy">
+            <img src="screenshots/reader-notes.webp" alt="The Notes panel over the reader, showing a saved key idea tied to a highlighted passage." width="2560" height="1640" loading="lazy">
           </div>
           <figcaption>
             <span class="index">FIG. 03</span>
-            <span>Highlight a passage, add a note, and keep open questions in one place.</span>
+            <span>Open Notes to see your highlights and jump back to the text.</span>
           </figcaption>
         </figure>
         <figure class="shot">
@@ -197,11 +196,11 @@
               <span>Library</span>
               <span class="reader-mode">LIBRARY</span>
             </div>
-            <img src="screenshots/library.webp" alt="The library home screen with a Continue reading card, a review count, and a book on the shelf." width="2560" height="1640" loading="lazy">
+            <img src="screenshots/library.webp" alt="The library home screen with a Continue reading card and three sample books with covers." width="2560" height="1640" loading="lazy">
           </div>
           <figcaption>
             <span class="index">FIG. 04</span>
-            <span>Pick up the thread where you left off, with your open questions in view.</span>
+            <span>Find a book by its cover or continue from your last chapter.</span>
           </figcaption>
         </figure>
       </div>
@@ -210,25 +209,26 @@
     <section class="install" id="install" aria-labelledby="install-title">
       <div class="wrap install-inner">
         <div>
-          <p class="label">VERSION 0.1.1 BETA</p>
+          <p class="label">VERSION 0.1.2 BETA</p>
           <h2 id="install-title">Your books.<br>Your machine.</h2>
-          <p>Your library and reading data stay on your device. Download livre for your operating system.</p>
+          <p>This beta focuses on reading, highlights, and notes. Your library and reading data stay on your device.</p>
+          <p>Upgrading from an earlier beta? Back up your library first. Some study tools are on hold while we improve them. <a href="https://github.com/Adam-Etyang/livre-downloads/releases/tag/v0.1.2">See what changed</a>.</p>
           <a class="text-link feedback-link" href="#feedback">Report a problem</a>
         </div>
         <div class="install-package">
           <div class="download-platform">
             <h3>macOS</h3>
             <div class="download-options">
-              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_aarch64.dmg">Apple Silicon <span>.dmg</span></a>
-              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_x64.dmg">Intel <span>.dmg</span></a>
+              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_aarch64.dmg">Apple Silicon <span>.dmg</span></a>
+              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_x64.dmg">Intel <span>.dmg</span></a>
             </div>
             <p>The Mac beta is unnotarized. If macOS blocks the first launch, see <a href="https://support.apple.com/en-us/102445">Apple’s first-launch instructions</a>.</p>
           </div>
           <div class="download-platform">
             <h3>Windows</h3>
             <div class="download-options">
-              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_x64-setup.exe">x64 <span>.exe</span></a>
-              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_arm64-setup.exe">ARM64 <span>.exe</span></a>
+              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_x64-setup.exe">x64 <span>.exe</span></a>
+              <a class="button" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_arm64-setup.exe">ARM64 <span>.exe</span></a>
             </div>
             <p>The Windows beta is unsigned. Windows 11 Smart App Control can block it from opening, even after installation. <a href="https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions">Microsoft’s Smart App Control guidance</a></p>
           </div>
@@ -237,17 +237,17 @@
             <div class="download-group" role="group" aria-label="Linux x64 downloads">
               <span>x64</span>
               <div class="download-options">
-                <a class="button" aria-label="Linux x64 AppImage" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_amd64.AppImage">AppImage</a>
-                <a class="button" aria-label="Linux x64 Debian package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_amd64.deb">.deb</a>
-                <a class="button" aria-label="Linux x64 RPM package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre-0.1.1-1.x86_64.rpm">.rpm</a>
+                <a class="button" aria-label="Linux x64 AppImage" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_amd64.AppImage">AppImage</a>
+                <a class="button" aria-label="Linux x64 Debian package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_amd64.deb">.deb</a>
+                <a class="button" aria-label="Linux x64 RPM package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre-0.1.2-1.x86_64.rpm">.rpm</a>
               </div>
             </div>
             <div class="download-group" role="group" aria-label="Linux ARM64 downloads">
               <span>ARM64</span>
               <div class="download-options">
-                <a class="button" aria-label="Linux ARM64 AppImage" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_aarch64.AppImage">AppImage</a>
-                <a class="button" aria-label="Linux ARM64 Debian package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre_0.1.1_arm64.deb">.deb</a>
-                <a class="button" aria-label="Linux ARM64 RPM package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.1/livre-0.1.1-1.aarch64.rpm">.rpm</a>
+                <a class="button" aria-label="Linux ARM64 AppImage" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_aarch64.AppImage">AppImage</a>
+                <a class="button" aria-label="Linux ARM64 Debian package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre_0.1.2_arm64.deb">.deb</a>
+                <a class="button" aria-label="Linux ARM64 RPM package" href="https://github.com/Adam-Etyang/livre-downloads/releases/download/v0.1.2/livre-0.1.2-1.aarch64.rpm">.rpm</a>
               </div>
             </div>
             <p>If you choose an AppImage, mark the downloaded file executable before opening it.</p>
@@ -260,7 +260,7 @@
       <form id="feedback-form" action="https://livre-feedback.vercel.app/api/feedback" method="post">
         <div class="feedback-fields">
           <label><span>livre version <small>(optional)</small></span>
-            <input name="version" maxlength="40" placeholder="0.1.1">
+            <input name="version" maxlength="40" placeholder="0.1.2">
           </label>
           <label><span>Operating system and processor <small>(optional)</small></span>
             <input name="platform" maxlength="120" placeholder="Windows 11 x64">
