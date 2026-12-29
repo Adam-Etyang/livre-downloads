@@ -290,6 +290,16 @@ mark { background: #e8f8ad; color: inherit; }
 .feedback button:disabled { opacity: .65; }
 .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.7rem; }
 .site-footer p { color: var(--muted); }
+.not-found { padding-block: clamp(4rem, 10vw, 8rem); max-width: 40rem; }
+.not-found .label { color: var(--purple); }
+.not-found h1 {
+  margin-block: 1rem 1.1rem;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 740;
+  line-height: .98;
+  letter-spacing: -.055em;
+}
+.not-found p:not(.label) { max-width: 38ch; color: var(--muted); font-size: 1.08rem; }
 
 @media (max-width: 72rem) {
   .wrap { width: calc(100% - 4rem); }
