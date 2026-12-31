@@ -313,6 +313,9 @@ mark { background: #e8f8ad; color: inherit; }
 .faq-list details p { margin: 0 0 1rem; }
 .install-notes .download-options { margin-top: 1rem; }
 .install-notes .button { color: inherit; }
+.changelog-release { margin-top: 2.1rem; }
+.changelog-release h2 { margin-top: 0; }
+.changelog-meta { margin-top: -.2rem; font-size: .92rem; }
 .not-found { padding-block: clamp(4rem, 10vw, 8rem); max-width: 40rem; }
 .not-found .label { color: var(--purple); }
 .not-found h1 {
