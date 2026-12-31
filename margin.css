@@ -174,12 +174,12 @@ nav a:hover, .text-link:hover { text-decoration: underline; text-underline-offse
 }
 .sample-label { color: var(--purple); font: 600 .66rem/1.45 var(--mono); letter-spacing: .045em; }
 .sample-label span { color: #7b689c; }
-.sample h2 {
+.sample-title {
   margin-block: .45rem .65rem;
   font: 400 clamp(1.65rem, 2.7vw, 2.65rem)/1.05 var(--serif);
   letter-spacing: -.05em;
 }
-.sample p:not(.sample-label) { margin-block: .6rem; font: .96rem/1.45 var(--serif); }
+.sample p:not(.sample-label):not(.sample-title) { margin-block: .6rem; font: .96rem/1.45 var(--serif); }
 mark { background: #e8f8ad; color: inherit; }
 .margin-note {
   margin-top: 3.5rem;
@@ -290,6 +290,29 @@ mark { background: #e8f8ad; color: inherit; }
 .feedback button:disabled { opacity: .65; }
 .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.7rem; }
 .site-footer p { color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1.1rem; }
+.page { padding-block: clamp(3rem, 8vw, 6rem); }
+.page-copy { max-width: 44rem; }
+.page .label { color: var(--purple); }
+.page h1 {
+  margin-block: 1rem 1.1rem;
+  font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+  font-weight: 740;
+  line-height: .98;
+  letter-spacing: -.055em;
+}
+.page h2 { margin: 2.1rem 0 .7rem; font-size: 1.35rem; letter-spacing: -.03em; }
+.page p, .page li { color: var(--muted); }
+.page p + p, .page ul, .page ol { margin-top: .85rem; }
+.page a { color: var(--purple); }
+.page ul, .page ol { padding-left: 1.2rem; }
+.page li + li { margin-top: .4rem; }
+.faq-list { display: grid; gap: .35rem; margin-top: 1.5rem; }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { padding: .95rem 0; cursor: pointer; font-weight: 650; }
+.faq-list details p { margin: 0 0 1rem; }
+.install-notes .download-options { margin-top: 1rem; }
+.install-notes .button { color: inherit; }
 .not-found { padding-block: clamp(4rem, 10vw, 8rem); max-width: 40rem; }
 .not-found .label { color: var(--purple); }
 .not-found h1 {
